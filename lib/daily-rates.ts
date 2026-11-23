@@ -14,36 +14,36 @@
  * them, so they stay in lib/jewellery-value.ts as static defaults.
  */
 
-export const FETCHED_AT = "2026-11-22T14:14:15.116Z";
+export const FETCHED_AT = "2026-11-23T17:36:06.058Z";
 
 /** Gold "Pengar direkt" SEK/g, by karat string. */
 export const GOLD_SEK_PER_G: Record<string, number> = {
-  "24"   : 1105.36,
-  "23"   : 958.95,
-  "22"   : 900.58,
-  "21.6" : 900.58,
-  "21"   : 900.58,
-  "18"   : 750.48,
-  "14"   : 583.71,
-  "9"    : 375.24,
+  "24"   : 1151.45,
+  "23"   : 998.93,
+  "22"   : 938.13,
+  "21.6" : 938.13,
+  "21"   : 938.13,
+  "18"   : 781.77,
+  "14"   : 608.05,
+  "9"    : 390.89,
 };
 
 /** Silver "Pengar direkt" SEK/g, by purity number. */
 export const SILVER_SEK_PER_G: Record<number, number> = {
-  925: 8.15,
-  900: 7.93,
-  830: 7.32,
-  800: 7.05,
-  600: 5.29,
-  400: 3.53,
+  925: 8.68,
+  900: 8.45,
+  830: 7.79,
+  800: 7.51,
+  600: 5.63,
+  400: 3.75,
 };
 
 /** EUR per 1 unit of the named currency. ECB reference rates. */
 export const EUR_PER: Record<string, number> = {
   DKK: 0.1338,
   EUR: 1,
-  GBP: 1.1942,
-  NOK: 0.0933,
-  SEK: 0.0892,
-  USD: 0.9099,
+  GBP: 1.1951,
+  NOK: 0.0932,
+  SEK: 0.089,
+  USD: 0.9142,
 };
